@@ -17,8 +17,6 @@ Senior Security Engineer focused on Detection Engineering, SIEM optimization, Se
 - Detection Engineering Lab
 - SOAR Automation Playbooks
 - Malware Analysis Lab
-- TechProIQ LMS Security Architecture
 
 ## Contact
 - LinkedIn: [(https://www.linkedin.com/in/ramdhakal/)]
-- Email: rdhakal@techproIQ.com
